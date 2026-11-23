@@ -1,0 +1,203 @@
+
+/*
+    Name: Verdis Moorer
+    Date: November 23, 2026
+    Assignment: CSD-340 bioSite Development
+*/
+
+/* Global colors and typography */
+:root {
+    --primary-color: #283593;
+    --secondary-color: #673ab7;
+    --accent-color: #ffca28;
+    --background-color: #f4f6fb;
+    --text-color: #263238;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+    color: var(--white);
+    padding: 45px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 10px 0 0;
+    font-size: 1.1rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #1a237e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+    background-color: var(--accent-color);
+    color: #1a237e;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.hero {
+    background-color: var(--white);
+    text-align: center;
+    padding: 40px 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+h3 {
+    color: var(--secondary-color);
+    font-size: 1.3rem;
+    margin-top: 0;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+.content-section {
+    background-color: var(--white);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+
+.content-section a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.content-section a:hover {
+    color: var(--secondary-color);
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 250px;
+    background-color: #eef0ff;
+    border-left: 5px solid var(--secondary-color);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Images for future additions */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-top: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #1a237e;
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px auto;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero,
+    .content-section {
+        padding: 20px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+}

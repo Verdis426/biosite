@@ -1,2 +1,6 @@
-# biosite
-CSD-340 bioSite project featuring Tyler's biography, interests, and hobbies.
+# CSD 340 Web Development with HTML and CSS
+
+## Contributors
+
+- Dr. Abdullah
+- Verdis Moorer
